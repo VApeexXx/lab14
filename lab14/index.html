@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Менеджер задач (AJAX)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container" id="authBlock">
+        <h2>Авторизация</h2>
+        <input type="text" id="username" placeholder="Имя пользователя" value="user">
+        <input type="password" id="password" placeholder="Пароль" value="123">
+        <button id="loginBtn">Войти</button>
+        <p id="authMessage" class="message"></p>
+    </div>
+
+    <div class="container" id="tasksBlock" style="display: none;">
+        <h2>Список задач</h2>
+        <div id="taskControls">
+            <input type="text" id="taskInput" placeholder="Новая задача">
+            <button id="addTaskBtn">➕ Добавить</button>
+        </div>
+        <div id="tasks"></div>
+        <button id="logoutBtn">Выйти</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
